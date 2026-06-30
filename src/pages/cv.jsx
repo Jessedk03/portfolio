@@ -106,6 +106,51 @@ export function CVPage() {
 
   return (
     <Container className="cv-page" py="xl">
+      {/* Navigation Links */}
+      <Paper 
+        withBorder 
+        shadow="sm" 
+        radius="lg" 
+        p="md"
+        mb="xl"
+        className="nav-paper"
+      >
+        <Group gap="md" justify="center" wrap="nowrap">
+          <Text 
+            component="a" 
+            href="/" 
+            className="nav-link"
+            fw={600}
+          >
+            Home
+          </Text>
+          <Text 
+            component="a" 
+            href="/about" 
+            className="nav-link"
+            fw={600}
+          >
+            About
+          </Text>
+          <Text 
+            component="a" 
+            href="/cv" 
+            className="nav-link active"
+            fw={600}
+          >
+            CV
+          </Text>
+          <Text 
+            component="a" 
+            href="/honours" 
+            className="nav-link"
+            fw={600}
+          >
+            Honours
+          </Text>
+        </Group>
+      </Paper>
+
       <Row>
         <Col xs={12} lg={10} xl={9} className="mx-auto">
           {/* Header */}
@@ -295,6 +340,42 @@ export function CVPage() {
               </Anchor>
             </Text>
           </Paper>
+
+          {/* Navigation Links */}
+          <Group gap="md" justify="center" mt="xl" className="page-nav">
+            <Text 
+              component="a" 
+              href="/" 
+              className="nav-link"
+              fw={600}
+            >
+              Home
+            </Text>
+            <Text 
+              component="a" 
+              href="/about" 
+              className="nav-link"
+              fw={600}
+            >
+              About
+            </Text>
+            <Text 
+              component="a" 
+              href="/cv" 
+              className="nav-link active"
+              fw={600}
+            >
+              CV
+            </Text>
+            <Text 
+              component="a" 
+              href="/honours" 
+              className="nav-link"
+              fw={600}
+            >
+              Honours
+            </Text>
+          </Group>
         </Col>
       </Row>
     </Container>

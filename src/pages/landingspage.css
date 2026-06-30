@@ -4,6 +4,31 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  padding: var(--spacing-lg);
+}
+
+/* Navigation Paper */
+.nav-paper {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  margin-bottom: var(--spacing-xl);
+}
+
+.nav-link {
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+}
+
+.nav-link:hover {
+  color: var(--color-accent-cyan);
+  background-color: rgba(6, 182, 212, 0.1);
+  text-decoration: none;
+}
+
+.nav-link[href="/"] {
+  color: var(--color-accent-cyan);
 }
 
 /* Hero Section */
@@ -74,6 +99,19 @@
 
 /* Responsive adjustments */
 @media (max-width: 767px) {
+  .landing-page {
+    padding: var(--spacing-md);
+  }
+  
+  .nav-paper {
+    padding: var(--spacing-sm);
+  }
+  
+  .nav-link {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+  
   .hero-section {
     text-align: center;
   }
@@ -101,6 +139,10 @@
 }
 
 @media (min-width: 768px) {
+  .landing-page {
+    padding: var(--spacing-xl);
+  }
+  
   .hero-section {
     text-align: left;
   }

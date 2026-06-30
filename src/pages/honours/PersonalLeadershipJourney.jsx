@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import './PersonalLeadershipJourney.css';
+import { Container, Paper, Group, Text } from "@mantine/core";
 import { hero, nodes, outro, habitNames } from './journeyData';
 
 /* Kleine inline-SVG iconen (currentColor), per component-type. */
@@ -102,63 +103,150 @@ export default function PersonalLeadershipJourney() {
   }, []);
 
   return (
-    <section className="plj-root" ref={rootRef}>
-      <header className="plj-hero">
-        <span className="plj-status">
-          <span><span className="plj-led" />{hero.status}</span>
-          <span><b>{hero.eyebrow}</b></span>
-        </span>
-        <h1 className="plj-title">
-          {hero.titlePre}
-          <span className="plj-spark">{hero.titleSpark}</span>
-          {hero.titlePost}
-        </h1>
-        <p className="plj-subtitle">{hero.subtitle}</p>
-        <p className="plj-byline">{hero.byline}</p>
-        <p className="plj-intro">{hero.intro}</p>
-        <hr className="plj-hero-rule" />
-      </header>
+    <>
+      {/* Navigation Links */}
+      <Container py="xl">
+        <Paper 
+          withBorder 
+          shadow="sm" 
+          radius="lg" 
+          p="md"
+          mb="xl"
+          className="nav-paper"
+        >
+          <Group gap="md" justify="center" wrap="nowrap">
+            <Text 
+              component="a" 
+              href="/" 
+              className="nav-link"
+              fw={600}
+            >
+              Home
+            </Text>
+            <Text 
+              component="a" 
+              href="/about" 
+              className="nav-link"
+              fw={600}
+            >
+              About
+            </Text>
+            <Text 
+              component="a" 
+              href="/cv" 
+              className="nav-link"
+              fw={600}
+            >
+              CV
+            </Text>
+            <Text 
+              component="a" 
+              href="/honours" 
+              className="nav-link active"
+              fw={600}
+            >
+              Honours
+            </Text>
+          </Group>
+        </Paper>
+      </Container>
 
-      <ol className="plj-timeline">
-        {nodes.map((node, i) => (
-          <li className="plj-node" key={node.refdes + i}>
-            <span className="plj-pad" aria-hidden="true" />
-            <article className="plj-card">
-              <div className="plj-card-head">
-                <span className="plj-icon">{icons[node.icon]}</span>
-                <span className="plj-refdes">{node.refdes}</span>
-                <span className="plj-tag">{node.tag}</span>
-              </div>
-              <h2 className="plj-card-title">{node.title}</h2>
-              <p className="plj-card-body">{node.body}</p>
-              {node.note && <p className="plj-card-note">{node.note}</p>}
-              {node.habits && node.habits.length > 0 && (
-                <ul className="plj-pins">
-                  {node.habits.map((h) => (
-                    <li className="plj-pin" key={h}>
-                      <b>{h}</b> {habitNames[h]}
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </article>
-          </li>
-        ))}
-      </ol>
+      <section className="plj-root" ref={rootRef}>
+        <header className="plj-hero">
+          <span className="plj-status">
+            <span><span className="plj-led" />{hero.status}</span>
+            <span><b>{hero.eyebrow}</b></span>
+          </span>
+          <h1 className="plj-title">
+            {hero.titlePre}
+            <span className="plj-spark">{hero.titleSpark}</span>
+            {hero.titlePost}
+          </h1>
+          <p className="plj-subtitle">{hero.subtitle}</p>
+          <p className="plj-byline">{hero.byline}</p>
+          <p className="plj-intro">{hero.intro}</p>
+          <hr className="plj-hero-rule" />
+        </header>
 
-      <footer className="plj-outro">
-        <span className="plj-boot">
-          <span className="plj-ok">[ OK ]</span>
-          {outro.boot.replace('[ OK ]', '')}
-        </span>
-        <h2 className="plj-outro-title">
-          {outro.titlePre}
-          <span className="plj-spark">{outro.titleSpark}</span>
-          {outro.titlePost}
-        </h2>
-        <p className="plj-thanks">{outro.thanks}</p>
-        <p className="plj-sign">{outro.sign}</p>
-      </footer>
-    </section>
+        <ol className="plj-timeline">
+          {nodes.map((node, i) => (
+            <li className="plj-node" key={node.refdes + i}>
+              <span className="plj-pad" aria-hidden="true" />
+              <article className="plj-card">
+                <div className="plj-card-head">
+                  <span className="plj-icon">{icons[node.icon]}</span>
+                  <span className="plj-refdes">{node.refdes}</span>
+                  <span className="plj-tag">{node.tag}</span>
+                </div>
+                <h2 className="plj-card-title">{node.title}</h2>
+                <p className="plj-card-body">{node.body}</p>
+                {node.note && <p className="plj-card-note">{node.note}</p>}
+                {node.habits && node.habits.length > 0 && (
+                  <ul className="plj-pins">
+                    {node.habits.map((h) => (
+                      <li className="plj-pin" key={h}>
+                        <b>{h}</b> {habitNames[h]}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </article>
+            </li>
+          ))}
+        </ol>
+
+        <footer className="plj-outro">
+          <span className="plj-boot">
+            <span className="plj-ok">[ OK ]</span>
+            {outro.boot.replace('[ OK ]', '')}
+          </span>
+          <h2 className="plj-outro-title">
+            {outro.titlePre}
+            <span className="plj-spark">{outro.titleSpark}</span>
+            {outro.titlePost}
+          </h2>
+          <p className="plj-thanks">{outro.thanks}</p>
+          <p className="plj-sign">{outro.sign}</p>
+        </footer>
+
+        {/* Navigation Links */}
+        <Container py="xl">
+          <Group gap="md" justify="center" className="page-nav">
+            <Text 
+              component="a" 
+              href="/" 
+              className="nav-link"
+              fw={600}
+            >
+              Home
+            </Text>
+            <Text 
+              component="a" 
+              href="/about" 
+              className="nav-link"
+              fw={600}
+            >
+              About
+            </Text>
+            <Text 
+              component="a" 
+              href="/cv" 
+              className="nav-link"
+              fw={600}
+            >
+              CV
+            </Text>
+            <Text 
+              component="a" 
+              href="/honours" 
+              className="nav-link active"
+              fw={600}
+            >
+              Honours
+            </Text>
+          </Group>
+        </Container>
+      </section>
+    </>
   );
 }

@@ -26,7 +26,6 @@ const theme = createTheme({
     xl: '90em',
   },
   colors: {
-    // Override Mantine's default colors to match our theme
     cyan: [
       '#e0f7fa', '#b2ebf2', '#80deea', '#4dd0e1', '#26c6da',
       '#00bcd4', '#00acc1', '#0097a7', '#00838f', '#006064'

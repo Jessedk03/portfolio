@@ -39,6 +39,51 @@ export function HonoursOverview() {
 
   return (
     <Container className="honours-page" py="xl">
+      {/* Navigation Links */}
+      <Paper 
+        withBorder 
+        shadow="sm" 
+        radius="lg" 
+        p="md"
+        mb="xl"
+        className="nav-paper"
+      >
+        <Group gap="md" justify="center" wrap="nowrap">
+          <Text 
+            component="a" 
+            href="/" 
+            className="nav-link"
+            fw={600}
+          >
+            Home
+          </Text>
+          <Text 
+            component="a" 
+            href="/about" 
+            className="nav-link"
+            fw={600}
+          >
+            About
+          </Text>
+          <Text 
+            component="a" 
+            href="/cv" 
+            className="nav-link"
+            fw={600}
+          >
+            CV
+          </Text>
+          <Text 
+            component="a" 
+            href="/honours" 
+            className="nav-link active"
+            fw={600}
+          >
+            Honours
+          </Text>
+        </Group>
+      </Paper>
+
       <Paper 
         withBorder 
         shadow="sm" 
@@ -118,6 +163,42 @@ export function HonoursOverview() {
       <Text size="sm" c="dimmed" ta="center" mt="xl">
         More school-related projects and achievements will be added here as they are completed.
       </Text>
+
+      {/* Navigation Links */}
+      <Group gap="md" justify="center" mt="xl" className="page-nav">
+        <Text 
+          component="a" 
+          href="/" 
+          className="nav-link"
+          fw={600}
+        >
+          Home
+        </Text>
+        <Text 
+          component="a" 
+          href="/about" 
+          className="nav-link"
+          fw={600}
+        >
+          About
+        </Text>
+        <Text 
+          component="a" 
+          href="/cv" 
+          className="nav-link"
+          fw={600}
+        >
+          CV
+        </Text>
+        <Text 
+          component="a" 
+          href="/honours" 
+          className="nav-link active"
+          fw={600}
+        >
+          Honours
+        </Text>
+      </Group>
     </Container>
   );
 }

@@ -1,4 +1,4 @@
-import { Container, Image, Title, Text, Group } from "@mantine/core";
+import { Container, Image, Title, Text, Group, Paper } from "@mantine/core";
 import { Col, Row } from "react-bootstrap";
 import { useMediaQuery } from "@mantine/hooks";
 import { CardProjects } from "../components/card.jsx";
@@ -26,6 +26,51 @@ export function LandingPage() {
   
   return (
     <div className="landing-page">
+      {/* Navigation Links - Simple and Straight */}
+      <Paper 
+        withBorder 
+        shadow="sm" 
+        radius="lg" 
+        p="md"
+        mb="xl"
+        className="nav-paper"
+      >
+        <Group gap="md" justify="center" wrap="nowrap">
+          <Text 
+            component="a" 
+            href="/" 
+            className="nav-link"
+            fw={600}
+          >
+            Home
+          </Text>
+          <Text 
+            component="a" 
+            href="/about" 
+            className="nav-link"
+            fw={600}
+          >
+            About
+          </Text>
+          <Text 
+            component="a" 
+            href="/cv" 
+            className="nav-link"
+            fw={600}
+          >
+            CV
+          </Text>
+          <Text 
+            component="a" 
+            href="/honours" 
+            className="nav-link"
+            fw={600}
+          >
+            Honours
+          </Text>
+        </Group>
+      </Paper>
+
       {/* Hero Section */}
       <Container className="hero-section" py="xl">
         <Row className="align-items-center g-4">
