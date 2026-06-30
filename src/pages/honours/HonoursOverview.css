@@ -1,0 +1,139 @@
+/* Honours Overview Page Styles */
+
+.honours-page {
+  min-height: 100vh;
+  padding: var(--spacing-lg);
+}
+
+/* Navigation Paper */
+.nav-paper {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  margin-bottom: var(--spacing-xl);
+}
+
+.nav-link {
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+}
+
+.nav-link:hover {
+  color: var(--color-accent-cyan);
+  background-color: rgba(6, 182, 212, 0.1);
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: var(--color-accent-cyan);
+}
+
+/* Header */
+.honours-header {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  text-align: center;
+}
+
+.honours-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+.honours-description {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Honours Items */
+.honours-item {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  transition: all var(--transition-normal);
+}
+
+.honours-item:hover {
+  border-color: var(--color-accent-cyan);
+  box-shadow: var(--shadow-md);
+  transform: translateX(4px);
+}
+
+.honours-item-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-xs);
+}
+
+.honours-item-category {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.honours-item-description {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+.honours-item-arrow {
+  opacity: 0;
+  transition: all var(--transition-fast);
+}
+
+.honours-item:hover .honours-item-arrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+/* Page Navigation */
+.page-nav {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--color-primary-700);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .honours-page {
+    padding: var(--spacing-md);
+  }
+  
+  .nav-paper {
+    padding: var(--spacing-sm);
+  }
+  
+  .nav-link {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+  
+  .honours-header {
+    padding: var(--spacing-md);
+  }
+  
+  .honours-title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .honours-item {
+    padding: var(--spacing-md);
+  }
+  
+  Group {
+    flex-direction: column;
+    gap: var(--spacing-sm) !important;
+    align-items: flex-start !important;
+  }
+  
+  .honours-item-arrow {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  Group {
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,185 @@
+/* CV Page Specific Styles */
+
+.cv-page {
+  min-height: 100vh;
+  padding: var(--spacing-lg);
+}
+
+/* Navigation Paper */
+.nav-paper {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  margin-bottom: var(--spacing-xl);
+}
+
+.nav-link {
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+}
+
+.nav-link:hover {
+  color: var(--color-accent-cyan);
+  background-color: rgba(6, 182, 212, 0.1);
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: var(--color-accent-cyan);
+}
+
+/* CV Header */
+.cv-header {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  text-align: center;
+}
+
+.cv-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-md);
+}
+
+.cv-subtitle {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* CV Sections */
+.cv-section {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+}
+
+.section-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  border-bottom: 2px solid var(--color-accent-cyan);
+  padding-bottom: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* CV Text */
+.cv-text {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* CV Divider */
+.cv-divider {
+  border-color: var(--color-primary-700);
+}
+
+/* Projects */
+.cv-project {
+  margin-bottom: var(--spacing-md);
+}
+
+.project-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Experience */
+.cv-experience {
+  margin-bottom: var(--spacing-md);
+}
+
+.experience-role {
+  color: var(--color-text-primary);
+}
+
+.experience-company,
+.experience-period {
+  color: var(--color-text-muted);
+}
+
+/* Education */
+.cv-education {
+  margin-bottom: var(--spacing-md);
+}
+
+.education-degree {
+  color: var(--color-text-primary);
+}
+
+.education-institution,
+.education-period {
+  color: var(--color-text-muted);
+}
+
+/* Skills */
+.skills-category {
+  color: var(--color-accent-cyan);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-xs);
+}
+
+.skills-items {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* Page Navigation */
+.page-nav {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--color-primary-700);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .cv-page {
+    padding: var(--spacing-md);
+  }
+  
+  .nav-paper {
+    padding: var(--spacing-sm);
+  }
+  
+  .nav-link {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+  
+  .cv-header,
+  .cv-section {
+    padding: var(--spacing-md);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .cv-text {
+    font-size: var(--font-size-sm);
+  }
+  
+  .cv-divider {
+    margin: var(--spacing-sm) 0;
+  }
+  
+  Group {
+    flex-direction: column;
+    gap: var(--spacing-sm) !important;
+  }
+  
+  .experience-period,
+  .education-period {
+    text-align: right;
+  }
+}
+
+@media (min-width: 768px) {
+  Group {
+    flex-direction: row;
+  }
+  
+  .experience-period,
+  .education-period {
+    margin-left: auto;
+  }
+}
