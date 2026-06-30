@@ -1,0 +1,75 @@
+/* About Page Specific Styles */
+
+.about-page {
+  min-height: 100vh;
+}
+
+/* Section Paper */
+.section-paper {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  transition: all var(--transition-normal);
+}
+
+.section-paper:hover {
+  border-color: var(--color-accent-cyan);
+  box-shadow: var(--shadow-md);
+}
+
+.section-icon {
+  opacity: 0.8;
+  transition: opacity var(--transition-fast);
+}
+
+.section-paper:hover .section-icon {
+  opacity: 1;
+}
+
+.section-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: 0;
+}
+
+.section-text {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* Connect Section */
+.connect-paper {
+  background-color: var(--color-bg-primary);
+  border-color: var(--color-primary-700);
+  text-align: center;
+}
+
+.connect-button {
+  transition: all var(--transition-fast);
+  font-weight: var(--font-weight-medium);
+}
+
+.connect-button:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .section-paper {
+    padding: var(--spacing-md);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .section-text {
+    font-size: var(--font-size-sm);
+  }
+}
+
+@media (min-width: 768px) {
+  .section-paper {
+    padding: var(--spacing-lg);
+  }
+}

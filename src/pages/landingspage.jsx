@@ -1,65 +1,81 @@
-import {Container, Image} from "@mantine/core";
-import {Col, Row} from "react-bootstrap";
-import {useMediaQuery} from "@mantine/hooks";
-import {CardProjects} from "../components/card.jsx";
+import { Container, Image, Title, Text, Group } from "@mantine/core";
+import { Col, Row } from "react-bootstrap";
+import { useMediaQuery } from "@mantine/hooks";
+import { CardProjects } from "../components/card.jsx";
+import "./landingspage.css";
 
 import memoji from '../assets/img/memoji.webp';
 
 // eslint-disable-next-line react-refresh/only-export-components
 export function getAge(birthdayDate) {
-    const birthday = new Date(birthdayDate);
-    const today = new Date();
+  const birthday = new Date(birthdayDate);
+  const today = new Date();
 
-    let age = today.getFullYear() - birthday.getFullYear();
-    const monthDiff = today.getMonth() - birthday.getMonth();
+  let age = today.getFullYear() - birthday.getFullYear();
+  const monthDiff = today.getMonth() - birthday.getMonth();
 
-    if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthday.getDate())) {
-        age--;
-    }
+  if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthday.getDate())) {
+    age--;
+  }
 
-    return age;
+  return age;
 }
 
 export function LandingPage() {
-    const isMobile = useMediaQuery(`(max-width: 767px)`);
-    return (
-        <>
-            <Container className={"py-3 border-bottom"}>
-                <Row className="align-items-center">
-                    <Col xs={12} md={8}
-                         className={`text-center text-md-start mb-3 mb-md-0 ${isMobile ? 'px-3' : 'ps-5'}`}>
-                        <p className={"m-0"}>Hi! Welcome to my website my name is </p>
-                        <h1>Jesse</h1>
-                        <p>I am {getAge('2003-05-14')} years old, living in Utrecht, Netherlands.
-                            If you want to know more about me, then navigate through the website!
-                        </p>
-                    </Col>
+  const isMobile = useMediaQuery("(max-width: 767px)");
+  
+  return (
+    <div className="landing-page">
+      {/* Hero Section */}
+      <Container className="hero-section" py="xl">
+        <Row className="align-items-center g-4">
+          <Col xs={12} md={8} className="text-center text-md-start">
+            <Group gap="xs" mb="sm" className="justify-content-center justify-content-md-start">
+              <Text size="lg" className="greeting">
+                Hi! Welcome to my website.
+              </Text>
+            </Group>
+            
+            <Title order={1} className="hero-title" mb="sm">
+              I'm Jesse
+            </Title>
+            
+            <Text size="xl" className="hero-description">
+              {getAge('2003-05-14')} years old, living in Utrecht, Netherlands.
+              <br />
+              Passionate about software development and creating clean, efficient code.
+            </Text>
+          </Col>
 
-                    <Col xs={12} md={4} className="d-flex justify-content-center align-items-center">
-                        <Image
-                            src={memoji}
-                            alt={"memoji"}
-                            style={{
-                                width: 200,
-                                height: 200,
-                                borderRadius: "50%",
-                                objectFit: "cover",
-                            }}
-                            className="shadow"
-                        />
-                    </Col>
-                </Row>
-            </Container>
-            <Container className={"mb-5"}>
-                <Row className="align-items-center pt-3">
-                    <h2 className={`mb-0 ${isMobile ? 'px-3 text-center w-100' : 'ps-5'}`}>Projects</h2>
-                    <small className={`text-muted fst-italic mb-1 ${isMobile ? 'px-3 text-center w-100' : 'ps-5'}`}>New to Old</small>
-                    <Col xs={12} md={4} className="text-center w-100">
-                        <CardProjects/>
-                    </Col>
-                </Row>
-            </Container>
-        </>
-    );
+          <Col xs={12} md={4} className="d-flex justify-content-center">
+            <div className="memoji-container">
+              <Image
+                src={memoji}
+                alt="Jesse's memoji"
+                className="memoji-image"
+              />
+            </div>
+          </Col>
+        </Row>
+      </Container>
+
+      {/* Projects Section */}
+      <Container className="projects-section" py="xl">
+        <Row>
+          <Col xs={12}>
+            <Group gap="xs" mb="xl" className="justify-content-center justify-content-md-between">
+              <Title order={2} className="projects-title">
+                My Projects
+              </Title>
+              <Text size="sm" c="dimmed" className="projects-subtitle">
+                New to Old
+              </Text>
+            </Group>
+            
+            <CardProjects />
+          </Col>
+        </Row>
+      </Container>
+    </div>
+  );
 }
-

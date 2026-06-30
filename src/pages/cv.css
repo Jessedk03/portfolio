@@ -1,0 +1,140 @@
+/* CV Page Specific Styles */
+
+.cv-page {
+  min-height: 100vh;
+}
+
+/* CV Header */
+.cv-header {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  text-align: center;
+}
+
+.cv-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-md);
+}
+
+.cv-subtitle {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* CV Sections */
+.cv-section {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+}
+
+.section-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  border-bottom: 2px solid var(--color-accent-cyan);
+  padding-bottom: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* CV Text */
+.cv-text {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* CV Divider */
+.cv-divider {
+  border-color: var(--color-primary-700);
+}
+
+/* Projects */
+.cv-project {
+  margin-bottom: var(--spacing-md);
+}
+
+.project-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Experience */
+.cv-experience {
+  margin-bottom: var(--spacing-md);
+}
+
+.experience-role {
+  color: var(--color-text-primary);
+}
+
+.experience-company,
+.experience-period {
+  color: var(--color-text-muted);
+}
+
+/* Education */
+.cv-education {
+  margin-bottom: var(--spacing-md);
+}
+
+.education-degree {
+  color: var(--color-text-primary);
+}
+
+.education-institution,
+.education-period {
+  color: var(--color-text-muted);
+}
+
+/* Skills */
+.skills-category {
+  color: var(--color-accent-cyan);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-xs);
+}
+
+.skills-items {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .cv-header,
+  .cv-section {
+    padding: var(--spacing-md);
+  }
+  
+  .section-title {
+    font-size: var(--font-size-lg);
+  }
+  
+  .cv-text {
+    font-size: var(--font-size-sm);
+  }
+  
+  .cv-divider {
+    margin: var(--spacing-sm) 0;
+  }
+  
+  Group {
+    flex-direction: column;
+    gap: var(--spacing-sm) !important;
+  }
+  
+  .experience-period,
+  .education-period {
+    text-align: right;
+  }
+}
+
+@media (min-width: 768px) {
+  Group {
+    flex-direction: row;
+  }
+  
+  .experience-period,
+  .education-period {
+    margin-left: auto;
+  }
+}

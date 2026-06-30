@@ -1,0 +1,94 @@
+/* Honours Overview Page Styles */
+
+.honours-page {
+  min-height: 100vh;
+}
+
+/* Header */
+.honours-header {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  text-align: center;
+}
+
+.honours-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+.honours-description {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Honours Items */
+.honours-item {
+  background-color: var(--color-bg-secondary);
+  border-color: var(--color-primary-700);
+  transition: all var(--transition-normal);
+}
+
+.honours-item:hover {
+  border-color: var(--color-accent-cyan);
+  box-shadow: var(--shadow-md);
+  transform: translateX(4px);
+}
+
+.honours-item-title {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--spacing-xs);
+}
+
+.honours-item-category {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.honours-item-description {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+}
+
+.honours-item-arrow {
+  opacity: 0;
+  transition: all var(--transition-fast);
+}
+
+.honours-item:hover .honours-item-arrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .honours-header {
+    padding: var(--spacing-md);
+  }
+  
+  .honours-title {
+    font-size: var(--font-size-2xl);
+  }
+  
+  .honours-item {
+    padding: var(--spacing-md);
+  }
+  
+  Group {
+    flex-direction: column;
+    gap: var(--spacing-sm) !important;
+    align-items: flex-start !important;
+  }
+  
+  .honours-item-arrow {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+  Group {
+    flex-direction: row;
+  }
+}
