@@ -227,7 +227,7 @@ export function CardProjects() {
                         <Text size="lg">
                             After finishing school, I got a job at the company where I completed my last internship.
                             Shortly
-                            after, I worked on the Insights Dashboard module before being assigned a new project —
+                            after, I worked on the Insights Dashboard module before being assigned a new project  - 
                             the Customer
                             Portal. The in-house Project Management System (PMS) was built with PHP 7.3, so I
                             suggested using
@@ -237,7 +237,7 @@ export function CardProjects() {
                         <Text size="lg" className="mt-4">
                             This was familiar territory for me, as we were taught Laravel in school, and both of my
                             previous internships
-                            involved working with Laravel. It felt like reconnecting with an old friend — catching
+                            involved working with Laravel. It felt like reconnecting with an old friend  -  catching
                             up on what&#39;s new,
                             but still familiar.
                         </Text>
@@ -297,7 +297,7 @@ export function CardProjects() {
                     <Container>
                         <Text size="lg">
                             For my CRM system, I wanted to have access to the data through a central dashboard. This is
-                            what I would consider the back office of my CRM — a place where I can manage customer data,
+                            what I would consider the back office of my CRM  -  a place where I can manage customer data,
                             subscriptions, and provide customer support.
                         </Text>
                         <Text size="lg" className="mt-4">

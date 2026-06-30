@@ -9,7 +9,8 @@ import { useNavigate } from "react-router-dom";
 const data = [
   { label: "Home", href: "/" },
   { label: "About me", href: "/about" },
-  { label: "Cv", href: "/cv" },
+  { label: "CV", href: "/cv" },
+  { label: "Honours", href: "/honours" },
 ];
 
 export function Navbar() {

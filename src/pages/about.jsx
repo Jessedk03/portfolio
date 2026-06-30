@@ -172,7 +172,7 @@ export function AboutPage() {
                         </Title>
                         <Text className={"py-1"}>
                             If you’ve gotten this far, you probably have a better idea of who I am. I’m always open to
-                            new opportunities and connections—whether it’s for work or just a casual chat.
+                            new opportunities and connections - whether it’s for work or just a casual chat.
                         </Text>
                         <Text className={"py-1"}>
                             {/*Media*/}
