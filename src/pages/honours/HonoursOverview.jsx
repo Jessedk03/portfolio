@@ -1,5 +1,5 @@
 import { Container, Title, Text, List, ThemeIcon, rem } from "@mantine/core";
-import { IconSchool, IconCertificate, IconBrandGithub } from "@tabler/icons-react";
+import { IconSchool } from "@tabler/icons-react";
 import classes from "./HonoursOverview.module.css";
 
 export function HonoursOverview() {
@@ -27,7 +27,7 @@ export function HonoursOverview() {
       >
         <List.Item>
           <Text component="a" href="/honours/personal_leadership" className={classes.link}>
-            <strong>Personal Leadership Journey</strong> - A deep dive into Covey's 7 Habits of Highly Effective People
+            <strong>Personal Leadership Journey</strong> - A deep dive into Covey&#39;s 7 Habits of Highly Effective People
           </Text>
           <Text size="sm" c="dimmed">
             Honours Program - HBO-ICT Software Development
@@ -59,5 +59,3 @@ export function HonoursOverview() {
     </Container>
   );
 }
-
-export default HonoursOverview;
