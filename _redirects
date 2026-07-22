@@ -1,5 +1,6 @@
+# Catchall for React Router (SPA fallback)
+/*    /index.html  200
+
 # Serve static files and directories asis
 /.wellknown/*  200
 /*.txt 200
-
-# Catchall for React Router (SPA fallback)
