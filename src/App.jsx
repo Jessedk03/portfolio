@@ -3,7 +3,7 @@ import { LandingPage } from "./pages/landingspage.jsx";
 import { AboutPage } from "./pages/about.jsx";
 import { CVPage } from "./pages/cv.jsx";
 import { Layout } from "./components/layout.jsx";
-import PersonalLeadershipJourney from "./pages/honours/PersonalLeadershipJourney.jsx";
+// import PersonalLeadershipJourney from "./pages/honours/PersonalLeadershipJourney.jsx";
 
 export function App() {
   return (
@@ -13,10 +13,10 @@ export function App() {
           <Route exact path="/" element={<LandingPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/cv" element={<CVPage />} />
-          <Route
-            path="/honours/personal_leadership"
-            element={<PersonalLeadershipJourney />}
-          />
+          {/*<Route*/}
+          {/*  path="/honours/personal_leadership"*/}
+          {/*  element={<PersonalLeadershipJourney />}*/}
+          {/*/>*/}
         </Routes>
       </Layout>
     </>
