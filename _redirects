@@ -1,1 +1,10 @@
-/* /index.html 200
+# Exclude static files and directories from the catch-all redirect
+/.well-known/*  -  200
+/*.txt          -  200
+/*.ico          -  200
+/*.png          -  200
+/*.jpg          -  200
+/*.webp         -  200
+/*.json         -  200
+/*.xml          -  200
+/*    /index.html  200
