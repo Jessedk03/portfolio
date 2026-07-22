@@ -4,9 +4,11 @@ RewriteBase /
 # Prevent direct access to index.html
 RewriteRule ^index\.html$ - [L]
 
-# If the requested resource is a valid file or directory, serve it.
+# Exclude static files and directories from the rewrite
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^/.well-known/ [NC]
+RewriteCond %{REQUEST_URI} !\.(txt|ico|png|jpg|jpeg|webp|json|xml)$ [NC]
 
 # For everything else, rewrite to index.html to handle React Router routes
 RewriteRule ^.*$ /index.html [L]
