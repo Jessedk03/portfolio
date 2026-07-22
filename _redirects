@@ -2,5 +2,5 @@
 /*    /index.html  200
 
 # Serve static files and directories asis
-/.wellknown/*  200
+/.well-known/*  200
 /*.txt 200
