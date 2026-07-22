@@ -1,4 +1,4 @@
-# Exclude static files and directories from the catch-all redirect
+# Serve static files and directories as-is
 /.well-known/*  -  200
 /*.txt          -  200
 /*.ico          -  200
@@ -7,4 +7,6 @@
 /*.webp         -  200
 /*.json         -  200
 /*.xml          -  200
+
+# Catch-all for React Router (SPA fallback)
 /*    /index.html  200
