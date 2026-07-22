@@ -1,12 +1,6 @@
 # Serve static files and directories asis
 /.wellknown/*  200
-/*.txt            200
-/*.ico            200
-/*.png            200
-/*.jpg            200
-/*.webp           200
-/*.json           200
-/*.xml            200
+/*.txt 200
 
 # Catchall for React Router (SPA fallback)
 /*    /index.html  200
