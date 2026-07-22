@@ -3,4 +3,5 @@
 
 # Serve static files and directories asis
 /.well-known/*  200
+/.well-known/*.txt  200
 /*.txt 200
